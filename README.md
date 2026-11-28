@@ -10,6 +10,7 @@ Every figure I publish should be checkable. Each folder holds one script, its as
 | [Agent fan-out tail latency](agent-fanout-tail-latency/) | A coordinator waiting on 10 parallel workers has a median 2.5x a single worker's; per-worker timeouts cap p95 | `tail_latency.py` | [Five Ways an Unreviewed AI Architecture Breaks in Production](https://abuzar18.github.io/blog/ai-architecture-review-failure-modes/) |
 | [Long-context pricing](long-context-pricing/) | On Gemini 4 Argon, input over 200K tokens bills the whole call at the long-context rate: 190K to 210K tokens doubles the cost | `long_context_cost.py` | Upcoming post |
 | [Eval repeat runs](eval-repeat-runs/) | Pass rates from 15 runs carry wide intervals; 12/15 and 13/15 cannot be told apart | `wilson_interval.py` | Upcoming post |
+| [RAG index sync](rag-index-sync/) | Upsert-only sync leaves 8% stale vectors after 12 weeks; hash diff with deletes re-embeds 1.2% of a full rebuild and stays exact | `index_sync.py` | Upcoming post |
 
 ## Run
 
