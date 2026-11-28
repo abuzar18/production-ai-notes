@@ -1,0 +1,9 @@
+Corpus after 12 weeks: 5,296 docs, 63,552 chunks
+strategy  chunks embedded  vs full  stale vectors  stale share
+full              743,280  100.0%              0        0.0%
+upsert             29,340    3.9%          5,493        8.0%
+diff                9,045    1.2%              0        0.0%
+
+One insertion into a 6,000-token doc, 500-token chunks, 10,000 random positions:
+fixed windows: 7.5 chunks re-embedded on average (of 12)
+structural chunks: 1 chunk re-embedded (the edited paragraph)
